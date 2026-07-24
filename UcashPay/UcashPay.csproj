@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <PackageId>UdotCASH.UcashPay</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>UdotCASH</Authors>
+    <Company>UdotCASH</Company>
+    <Description>U.CASH Pay client for .NET: create crypto + card checkouts and verify settlement webhooks. Non-custodial, zero-dependency.</Description>
+    <PackageTags>ucash;u.cash;payments;crypto;bitcoin;webhook</PackageTags>
+    <PackageProjectUrl>https://pay.u.cash</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/UdotCASH/ucashpay-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+</Project>
