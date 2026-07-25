@@ -3,6 +3,7 @@
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
     <PackageId>UdotCASH.UcashPay</PackageId>
+    <Title>U.CASH Pay Client</Title>
     <Version>0.1.0</Version>
     <Authors>UdotCASH</Authors>
     <Company>UdotCASH</Company>
