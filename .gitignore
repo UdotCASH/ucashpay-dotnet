@@ -1,0 +1,17 @@
+## .NET build output
+**/bin/
+**/obj/
+project.lock.json
+*.lock.json
+artifacts/
+
+## Visual Studio / Rider / VS Code user state
+*.user
+*.suo
+.vs/
+.idea/
+*.vspscc
+
+## Test results
+[Tt]est [Rr]esult*/
+[Bb]uild [Ll]og.*
